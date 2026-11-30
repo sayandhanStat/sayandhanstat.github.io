@@ -2,8 +2,8 @@
 
 This static site uses HTML, CSS, vanilla JavaScript, and JSON. GitHub Pages can serve it directly from a repository.
 
-
-
+My homepage link:
+https://sayandhanstat.github.io/
 
 
 
