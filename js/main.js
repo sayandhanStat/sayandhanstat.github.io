@@ -150,31 +150,34 @@ function renderAbout({ about, supervisor }) {
   const container = byId("about-content");
   const intro = element("p");
 
-const name = supervisor.name;
-const url = linkUrl(supervisor.url);
+  const name = supervisor.name;
+  const url = linkUrl(supervisor.url);
 
-if (name && about.intro.includes(name)) {
-  const index = about.intro.indexOf(name);
-  const highlighted = element("strong");
+  if (name && about.intro.includes(name)) {
+    const index = about.intro.indexOf(name);
+    const highlighted = element("strong");
 
-  highlighted.append(url ? link(name, url) : name);
+    highlighted.append(url ? link(name, url) : name);
 
-  intro.append(
-    about.intro.slice(0, index),
-    highlighted,
-    about.intro.slice(index + name.length)
-  );
-} else {
-  intro.textContent = about.intro;
-}
+    intro.append(
+      about.intro.slice(0, index),
+      highlighted,
+      about.intro.slice(index + name.length)
+    );
+  } else {
+    intro.textContent = about.intro;
+  }
+
   container.append(intro, element("p", about.currentResearch));
 
   const list = element("ul");
+
   for (const { topic, question } of about.directions) {
     const item = element("li");
     item.append(element("strong", topic), ": ", question);
     list.append(item);
   }
+
   container.append(list, element("p", about.previousEducation));
 }
 
