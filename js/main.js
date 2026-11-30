@@ -4,9 +4,15 @@ const byId = (id) => document.getElementById(id);
 const profileLinkLabels = {
   googleScholar: "Google Scholar",
   github: "GitHub",
-  orcid: "ORCID",
   linkedin: "LinkedIn",
+  orcid: "ORCID",
   cv: "CV"
+};
+const profileIconPaths = {
+  googleScholar: "M12 0 0 9.5l4.83 3.94a9 9 0 0 1 14.34 0L24 9.5 12 0Zm0 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z",
+  github: "M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.74.08-.74 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.53 11.53 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.6-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0Z",
+  linkedin: "M22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0ZM7.12 20.45H3.56V9H7.12v11.45ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12Zm15.11 13.02h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28Z",
+  orcid: "M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24ZM7.5 4.75a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Zm-.84 3.64h1.68v10.06H6.66V8.39Zm4.12 0h3.84a5.03 5.03 0 1 1 0 10.06h-3.84V8.39Zm1.68 1.6v6.86h2.08a3.43 3.43 0 1 0 0-6.86h-2.08Z"
 };
 const resourceLabels = {
   paper: "Paper",
@@ -44,6 +50,25 @@ function linkUrl(value) {
 function link(label, url, className) {
   const anchor = element("a", label, className);
   anchor.href = url;
+  return anchor;
+}
+
+function profileLink(key, label, url) {
+  const iconPath = profileIconPaths[key];
+  if (!iconPath) return link(label, url, "profile-cv");
+
+  const anchor = link("", url, "profile-icon");
+  anchor.setAttribute("aria-label", label);
+  anchor.title = label;
+  const namespace = "http://www.w3.org/2000/svg";
+  const icon = document.createElementNS(namespace, "svg");
+  icon.setAttribute("viewBox", "0 0 24 24");
+  icon.setAttribute("aria-hidden", "true");
+  icon.setAttribute("focusable", "false");
+  const path = document.createElementNS(namespace, "path");
+  path.setAttribute("d", iconPath);
+  icon.append(path);
+  anchor.append(icon);
   return anchor;
 }
 
@@ -101,8 +126,7 @@ function renderProfile(profile) {
   for (const [key, label] of Object.entries(profileLinkLabels)) {
     const url = linkUrl(links[key]);
     if (!url) continue;
-    const className = key === "cv" ? "profile-cv" : "";
-    byId("profile-links").append(link(label, url, className));
+    byId("profile-links").append(profileLink(key, label, url));
   }
 
   const cvUrl = linkUrl(links.cv);
