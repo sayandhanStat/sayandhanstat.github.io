@@ -8,12 +8,12 @@
     "src": "./assets/images/profile.jpg",
     "alt": "Portrait of Sayan Dhan"
   },
-  "email": "",
+  "email": "s.dhan@iitg.ac.in",
   "links": {
-    "googleScholar": "",
-    "github": "",
+    "googleScholar": "https://scholar.google.com/citations?user=j7pzHswAAAAJ",
+    "github": "https://github.com/sayandhanStat",
     "orcid": "",
-    "linkedin": "",
+    "linkedin": "https://www.linkedin.com/in/sayan-dhan-136443297",
     "cv": "./assets/documents/cv.pdf"
   },
   "supervisor": {
