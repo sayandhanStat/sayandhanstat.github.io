@@ -2,7 +2,7 @@
   "name": "Sayan Dhan",
   "position": "Ph.D. Scholar",
   "department": "Department of Mathematics",
-  "institution": "Indian Institute of Technology Guwahati (IIT Guwahati)",
+  "institution": "Indian Institute of Technology Guwahati",
   "location": "India",
   "photo": {
     "src": "./assets/images/profile.jpg",
@@ -14,7 +14,7 @@
     "github": "https://github.com/sayandhanStat",
     "orcid": "",
     "linkedin": "https://www.linkedin.com/in/sayan-dhan-136443297",
-    "cv": "./assets/documents/cv.pdf"
+    "cv": "./assets/documents/CV.pdf"
   },
   "supervisor": {
     "name": "",
@@ -41,7 +41,7 @@
         "question": "How can differential equation-based models represent evolving and uncertain temporal dynamics?"
       }
     ],
-    "previousEducation": "I completed my M.Sc. in Statistics and Computing at Banaras Hindu University and my B.Sc. in Statistics at Aliah University."
+    "previousEducation": "I completed my M.Sc. in Statistics and Computing at Banaras Hindu University."
   },
   "education": [
     {
@@ -52,12 +52,6 @@
     {
       "degree": "M.Sc. in Statistics and Computing",
       "institution": "Banaras Hindu University",
-      "dates": "",
-      "previous": true
-    },
-    {
-      "degree": "B.Sc. in Statistics",
-      "institution": "Aliah University",
       "dates": "",
       "previous": true
     }
