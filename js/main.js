@@ -83,7 +83,9 @@ async function readData(name) {
   const embedded = byId("preview-data");
   if (embedded) return JSON.parse(embedded.textContent)[name];
 
-  const response = await fetch(`./data/${name}.json`);
+  const response = await fetch(`./data/${name}.json`, {
+    cache: "no-store"
+});
   if (!response.ok) throw new Error(`${name}.json returned HTTP ${response.status}`);
   return response.json();
 }
