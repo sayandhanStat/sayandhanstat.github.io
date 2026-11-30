@@ -127,8 +127,27 @@ h2 {
 .profile-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0 0.65rem;
+  align-items: center;
+  gap: 4px;
   margin-top: 3px;
+}
+
+.profile-icon {
+  display: inline-grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  color: #222;
+}
+
+.profile-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.profile-links .profile-cv {
+  margin-inline-start: 5px;
 }
 
 .navigation {
