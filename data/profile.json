@@ -21,12 +21,12 @@
     "url": ""
   },
   "about": {
-    "intro": "I am a Ph.D. scholar in the Department of Mathematics at the Indian Institute of Technology Guwahati. I study mathematically structured machine learning models, with interests in stochastic differential equations, continuous-time learning, reinforcement learning, and quantitative finance.",
-    "currentResearch": "My current work investigates neural stochastic differential equations for financial volatility forecasting, symbolic financial factor discovery, and reinforcement learning for sequential decision-making in financial markets. These are some of the questions I am working on.",
+    "intro": "I am a Ph.D. scholar in the Department of Mathematics at the Indian Institute of Technology Guwahati. I study mathematically structured machine learning models, with interests in stochastic differential equations, continuous time learning, reinforcement learning, and quantitative finance.",
+    "currentResearch": "My current work investigates neural stochastic differential equations for financial volatility forecasting, symbolic financial factor discovery, and reinforcement learning for sequential decision making in financial markets. These are some of the questions I am working on.",
     "directions": [
       {
         "topic": "Neural Stochastic Differential Equations",
-        "question": "How can mathematically structured stochastic dynamics improve forecasting and latent-state stability?"
+        "question": "How can mathematically structured stochastic dynamics improve forecasting and latent state stability?"
       },
       {
         "topic": "Financial Machine Learning",
@@ -37,7 +37,7 @@
         "question": "How can reinforcement learning and stochastic modeling discover interpretable financial factors?"
       },
       {
-        "topic": "Continuous-Time Learning",
+        "topic": "Continuous Time Learning",
         "question": "How can differential equation-based models represent evolving and uncertain temporal dynamics?"
       }
     ],
