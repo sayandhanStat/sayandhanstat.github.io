@@ -22,15 +22,15 @@
   },
  "about": {
   "intro": "I am a Ph.D. scholar in the Department of Mathematics at the Indian Institute of Technology Guwahati. Previously, I completed my M.Sc. in Statistics and Computing at Banaras Hindu University and my B.Sc. in Statistics at Aliah University.",
-  "currentResearch": "My research interests include stochastic differential equations, continuous-time machine learning, reinforcement learning, and quantitative finance. I am particularly interested in developing mathematically structured learning models for forecasting, uncertainty quantification, and sequential decision-making. Some of the research questions I am currently exploring are:",
+  "currentResearch": "My research interests include stochastic differential equations, continuous time machine learning, reinforcement learning, and quantitative finance. I am particularly interested in developing mathematically structured learning models for forecasting, uncertainty quantification, and sequential decision making. Some of the research questions I am currently exploring are:",
   "directions": [
     {
       "topic": "Neural Stochastic Differential Equations",
-      "question": "How can structured stochastic dynamics improve forecasting accuracy and latent-state stability?"
+      "question": "How can structured stochastic dynamics improve forecasting accuracy and latent state stability?"
     },
     {
       "topic": "Continuous-Time Learning",
-      "question": "How can differential equation-based models represent evolving and uncertain temporal dynamics?"
+      "question": "How can differential equation based models represent evolving and uncertain temporal dynamics?"
     },
     {
       "topic": "Financial Machine Learning",
@@ -53,7 +53,7 @@
       "degree": "M.Sc. in Statistics and Computing",
       "institution": "Banaras Hindu University",
       "dates": "",
-      "previous": true
+      "previous": false
     }
   ],
   "teaching": [],
