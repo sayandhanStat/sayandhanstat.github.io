@@ -148,11 +148,25 @@ function renderProfile(profile) {
 
 function renderAbout({ about, supervisor }) {
   const container = byId("about-content");
-  const intro = element("p", about.intro);
-  if (supervisor.name) {
-    const url = linkUrl(supervisor.url);
-    intro.append(" My Ph.D. supervisor is ", url ? link(supervisor.name, url) : supervisor.name, ".");
-  }
+  const intro = element("p");
+
+const name = supervisor.name;
+const url = linkUrl(supervisor.url);
+
+if (name && about.intro.includes(name)) {
+  const index = about.intro.indexOf(name);
+  const highlighted = element("strong");
+
+  highlighted.append(url ? link(name, url) : name);
+
+  intro.append(
+    about.intro.slice(0, index),
+    highlighted,
+    about.intro.slice(index + name.length)
+  );
+} else {
+  intro.textContent = about.intro;
+}
   container.append(intro, element("p", about.currentResearch));
 
   const list = element("ul");
