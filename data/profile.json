@@ -20,29 +20,29 @@
     "name": "",
     "url": ""
   },
-  "about": {
-    "intro": "I am a Ph.D. scholar in the Department of Mathematics at the Indian Institute of Technology Guwahati. I study mathematically structured machine learning models, with interests in stochastic differential equations, continuous time learning, reinforcement learning, and quantitative finance.",
-    "currentResearch": "My current work investigates neural stochastic differential equations for financial volatility forecasting, symbolic financial factor discovery, and reinforcement learning for sequential decision making in financial markets. These are some of the questions I am working on.",
-    "directions": [
-      {
-        "topic": "Neural Stochastic Differential Equations",
-        "question": "How can mathematically structured stochastic dynamics improve forecasting and latent state stability?"
-      },
-      {
-        "topic": "Financial Machine Learning",
-        "question": "How can machine learning models improve volatility forecasting and financial risk estimation?"
-      },
-      {
-        "topic": "Symbolic Alpha Discovery",
-        "question": "How can reinforcement learning and stochastic modeling discover interpretable financial factors?"
-      },
-      {
-        "topic": "Continuous Time Learning",
-        "question": "How can differential equation-based models represent evolving and uncertain temporal dynamics?"
-      }
-    ],
-    "previousEducation": "I completed my M.Sc. in Statistics and Computing at Banaras Hindu University and my B.Sc. in Statistics at Aliah University. If you are interested in discussing any of these topics or exchanging research ideas, feel free to get in touch."
-  },
+ "about": {
+  "intro": "I am a Ph.D. scholar in the Department of Mathematics at the Indian Institute of Technology Guwahati. Previously, I completed my M.Sc. in Statistics and Computing at Banaras Hindu University and my B.Sc. in Statistics at Aliah University.",
+  "currentResearch": "My research interests include stochastic differential equations, continuous-time machine learning, reinforcement learning, and quantitative finance. I am particularly interested in developing mathematically structured learning models for forecasting, uncertainty quantification, and sequential decision-making. Some of the research questions I am currently exploring are:",
+  "directions": [
+    {
+      "topic": "Neural Stochastic Differential Equations",
+      "question": "How can structured stochastic dynamics improve forecasting accuracy and latent-state stability?"
+    },
+    {
+      "topic": "Continuous-Time Learning",
+      "question": "How can differential equation-based models represent evolving and uncertain temporal dynamics?"
+    },
+    {
+      "topic": "Financial Machine Learning",
+      "question": "How can machine learning models improve volatility forecasting and financial risk estimation?"
+    },
+    {
+      "topic": "Symbolic Alpha Discovery",
+      "question": "How can reinforcement learning and stochastic modeling discover interpretable financial factors?"
+    }
+  ],
+  "previousEducation": "If you are interested in discussing any of these topics or exchanging research ideas, feel free to get in touch."
+},
   "education": [
     {
       "degree": "Ph.D. Scholar in Mathematics",
