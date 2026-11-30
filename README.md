@@ -126,6 +126,4 @@ For an apex domain such as `sayandhan.com`:
 
 [GitHub domain verification](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages) and [GitHub Pages DNS configuration](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
 
-## Credits
 
-The layout takes its cues from [Naveen Raman’s homepage](https://naveenraman.com/), which credits [Martin Saveski’s academic template](https://github.com/msaveski/www_personal). Raleway is distributed under the [SIL Open Font License](assets/fonts/OFL.txt).
