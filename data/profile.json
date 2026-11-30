@@ -59,7 +59,7 @@
   "teaching": [],
   "academicActivities": [],
   "sections": {
-    "researchProjects": true,
+    "researchProjects": false,
     "education": false,
     "teaching": false,
     "academicActivities": false,
