@@ -60,7 +60,7 @@
   "academicActivities": [],
   "sections": {
     "researchProjects": true,
-    "education": true,
+    "education": false,
     "teaching": false,
     "academicActivities": false,
     "readingList": false
