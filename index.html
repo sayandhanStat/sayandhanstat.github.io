@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sayan Dhan | Academic Homepage</title>
+  <meta name="description" content="Sayan Dhan is a Ph.D. scholar in mathematics at IIT Guwahati working on stochastic differential equations, continuous-time learning, and quantitative finance.">
+  <meta name="author" content="Sayan Dhan">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sayan Dhan | Academic Homepage">
+  <meta property="og:description" content="Research in stochastic differential equations, continuous-time learning, reinforcement learning, and quantitative finance.">
+  <meta property="og:image" content="./assets/images/profile.jpg">
+  <meta property="og:image:alt" content="Sayan Dhan academic homepage">
+  <!-- Set the canonical URL, og:url, and absolute og:image URL once the public address is known. -->
+  <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <header class="page profile">
+    <img id="profile-image" class="profile-image" src="./assets/images/profile.jpg"
+         width="704" height="674" alt="">
+    <div class="profile-details">
+      <h1 id="profile-name">Sayan Dhan</h1>
+      <p>
+        <span id="profile-position">Ph.D. Scholar</span>, <span id="profile-department">Department of Mathematics</span><br>
+        <span id="profile-institution">Indian Institute of Technology Guwahati (IIT Guwahati)</span><span id="profile-location">, India</span>
+      </p>
+      <p id="profile-previous"></p>
+      <p id="profile-email" hidden></p>
+      <div id="profile-links" class="profile-links"></div>
+    </div>
+  </header>
+
+  <nav class="navigation" aria-label="Page sections">
+    <div class="page navigation-links">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#news">News</a>
+      <a href="#research-projects" id="projects-nav" hidden>Research Projects</a>
+      <a href="#reading-list" id="reading-nav" hidden>Reading List</a>
+      <a id="cv-nav" href="./assets/documents/cv.pdf" hidden>CV</a>
+    </div>
+  </nav>
+
+  <main class="page">
+    <p id="load-error" class="load-error" role="status" hidden></p>
+    <noscript><p>Enable JavaScript to view the research profile and publication list.</p></noscript>
+
+    <section id="about" class="academic-section" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div id="about-content"></div>
+    </section>
+
+    <section id="publications" class="academic-section" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <p id="scholar-note" hidden></p>
+      <p id="contribution-note" hidden></p>
+      <div class="publication-tabs" role="tablist" aria-label="Publication lists">
+        <button id="tab-selected" type="button" role="tab" aria-selected="true" aria-controls="papers-selected">Selected</button>
+        <button id="tab-all" type="button" role="tab" aria-selected="false" aria-controls="papers-all" tabindex="-1">All</button>
+      </div>
+      <div id="papers-selected" role="tabpanel" aria-labelledby="tab-selected" tabindex="0"></div>
+      <div id="papers-all" role="tabpanel" aria-labelledby="tab-all" tabindex="0" hidden></div>
+    </section>
+
+    <section id="news" class="academic-section" aria-labelledby="news-title">
+      <h2 id="news-title">News</h2>
+      <div id="news-content"></div>
+    </section>
+
+    <section id="research-projects" class="academic-section" aria-labelledby="projects-title" hidden>
+      <h2 id="projects-title">Research Projects</h2>
+      <div id="projects-content"></div>
+    </section>
+
+    <section id="education" class="academic-section" aria-labelledby="education-title" hidden>
+      <h2 id="education-title">Education</h2>
+      <div id="education-content"></div>
+    </section>
+
+    <section id="teaching" class="academic-section" aria-labelledby="teaching-title" hidden>
+      <h2 id="teaching-title">Teaching</h2>
+      <div id="teaching-content"></div>
+    </section>
+
+    <section id="academic-activities" class="academic-section" aria-labelledby="activities-title" hidden>
+      <h2 id="activities-title">Academic Activities</h2>
+      <div id="activities-content"></div>
+    </section>
+
+    <section id="reading-list" class="academic-section" aria-labelledby="reading-title" hidden>
+      <h2 id="reading-title">Reading List</h2>
+      <div id="reading-content"></div>
+    </section>
+  </main>
+</body>
+</html>

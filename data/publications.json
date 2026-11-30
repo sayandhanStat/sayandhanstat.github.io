@@ -1,0 +1,37 @@
+{
+  "includeUnpublished": true,
+  "publications": [
+    {
+      "title": "AlphaRJM: Reward-Jump Memory for Stochastic Return-Guided Alpha Discovery",
+      "authors": [
+        { "name": "Sayan Dhan" },
+        { "name": "Selvaraju Natarajan" }
+      ],
+      "venue": "arXiv",
+      "year": 2026,
+      "status": "preprint",
+      "selected": true,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.08581"
+      },
+      "bibtex": "@misc{dhan2026alpharjm,\n  title = {{AlphaRJM}: Reward-Jump Memory for Stochastic Return-Guided Alpha Discovery},\n  author = {Dhan, Sayan and Natarajan, Selvaraju},\n  year = {2026},\n  eprint = {2609.08581},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.LG},\n  url = {https://arxiv.org/abs/2609.08581}\n}"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AlphaRJM",
+      "description": "",
+      "links": {}
+    },
+    {
+      "name": "ReC-SDE and HReC-SDE",
+      "description": "",
+      "links": {}
+    },
+    {
+      "name": "VolSDEFactor",
+      "description": "",
+      "links": {}
+    }
+  ]
+}

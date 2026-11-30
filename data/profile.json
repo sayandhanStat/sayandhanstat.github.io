@@ -1,0 +1,74 @@
+{
+  "name": "Sayan Dhan",
+  "position": "Ph.D. Scholar",
+  "department": "Department of Mathematics",
+  "institution": "Indian Institute of Technology Guwahati (IIT Guwahati)",
+  "location": "India",
+  "photo": {
+    "src": "./assets/images/profile.jpg",
+    "alt": "Portrait of Sayan Dhan"
+  },
+  "email": "",
+  "links": {
+    "googleScholar": "",
+    "github": "",
+    "orcid": "",
+    "linkedin": "",
+    "cv": "./assets/documents/cv.pdf"
+  },
+  "supervisor": {
+    "name": "",
+    "url": ""
+  },
+  "about": {
+    "intro": "I am a Ph.D. scholar in the Department of Mathematics at the Indian Institute of Technology Guwahati. I study mathematically structured machine learning models, with interests in stochastic differential equations, continuous-time learning, reinforcement learning, and quantitative finance.",
+    "currentResearch": "My current work investigates neural stochastic differential equations for financial volatility forecasting, symbolic financial factor discovery, and reinforcement learning for sequential decision-making in financial markets. These are some of the questions I am working on.",
+    "directions": [
+      {
+        "topic": "Neural Stochastic Differential Equations",
+        "question": "How can mathematically structured stochastic dynamics improve forecasting and latent-state stability?"
+      },
+      {
+        "topic": "Financial Machine Learning",
+        "question": "How can machine learning models improve volatility forecasting and financial risk estimation?"
+      },
+      {
+        "topic": "Symbolic Alpha Discovery",
+        "question": "How can reinforcement learning and stochastic modeling discover interpretable financial factors?"
+      },
+      {
+        "topic": "Continuous-Time Learning",
+        "question": "How can differential equation-based models represent evolving and uncertain temporal dynamics?"
+      }
+    ],
+    "previousEducation": "I completed my M.Sc. in Statistics and Computing at Banaras Hindu University and my B.Sc. in Statistics at Aliah University."
+  },
+  "education": [
+    {
+      "degree": "Ph.D. Scholar in Mathematics",
+      "institution": "Indian Institute of Technology Guwahati",
+      "dates": ""
+    },
+    {
+      "degree": "M.Sc. in Statistics and Computing",
+      "institution": "Banaras Hindu University",
+      "dates": "",
+      "previous": true
+    },
+    {
+      "degree": "B.Sc. in Statistics",
+      "institution": "Aliah University",
+      "dates": "",
+      "previous": true
+    }
+  ],
+  "teaching": [],
+  "academicActivities": [],
+  "sections": {
+    "researchProjects": true,
+    "education": true,
+    "teaching": false,
+    "academicActivities": false,
+    "readingList": false
+  }
+}
