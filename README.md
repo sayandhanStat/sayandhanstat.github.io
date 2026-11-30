@@ -6,4 +6,7 @@ My homepage link:
 https://sayandhanstat.github.io/
 
 
+## Acknowledgments
 
+This website is based on a template developed by
+[Martin Saveski](https://github.com/msaveski/www_personal).
