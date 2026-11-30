@@ -347,3 +347,23 @@ h2 {
     display: none;
   }
 }
+
+/* Align publication buttons horizontally */
+.publication .entry-links {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin: 5px 5px 10px 0;
+    vertical-align: top;
+}
+
+.publication .citation {
+    display: inline-block;
+    margin: 5px 0 10px;
+    vertical-align: top;
+    max-width: 100%;
+}
+
+.publication .citation[open] {
+    display: block;
+}
